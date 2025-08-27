@@ -10,11 +10,12 @@ const data = [
   { value: 35000 },
   { value: 45000 },
   { value: 55000 },
-  { value: 35000 },
-  { value: 40000 },
-  { value: 45000 },
-  { value: 35000 },
-  { value: 50000 },
+  { value: 47000 },
+  { value: 57000 },
+  { value: 55000 },
+  { value: 60000 },
+  { value: 58000 },
+  { value: 65000 },
 ]
 
 const fadeInUp = {
@@ -87,7 +88,7 @@ export default function SeoDashboard() {
                 <ResponsiveContainer width="100%" height="100%">
                   <LineChart data={data}>
                     <Line
-                      type="monotone"
+                      type="natural"
                       dataKey="value"
                       stroke="#8b5cf6"
                       strokeWidth={2}
@@ -116,8 +117,8 @@ export default function SeoDashboard() {
               <div className="flex justify-between items-baseline">
                 <span className="text-zinc-400">Transcoding Control</span>
                 <div>
-                  <span className="text-2xl font-bold text-white">59.8K</span>
-                  <span className="text-green-500 ml-1">+10.7%</span>
+                  <span className="text-2xl font-bold text-white">76.9K</span>
+                  <span className="text-green-500 ml-1">+14.8%</span>
                 </div>
               </div>
               <div className="h-[200px] w-full">
