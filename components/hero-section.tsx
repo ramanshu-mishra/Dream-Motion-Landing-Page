@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { ApertureIcon, Code2, FileKey2, Sparkles} from 'lucide-react';
+import { ApertureIcon, Code2, FileKey2, MoveIcon, Sparkles, Timer, Video} from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Cover } from './ui/cover';
 
@@ -9,9 +9,9 @@ import { Cover } from './ui/cover';
 
 export function HeroSection() {
   const floatingElements = [
-    { id: 1, left: 10, top: 40, icon: <ApertureIcon className="w-8 h-8 text-purple-500 sm:inline-block hidden" />},
-    { id: 2, left: 50, top: 10, icon: <FileKey2 className="w-8 h-8 text-purple-500 hidden sm:inline-block" /> },
-    { id: 3, left: 85, top: 70, icon: <Code2 className="w-8 h-8 text-purple-500 hidden sm:inline-block" /> },
+    { id: 1, left: 10, top: 40, icon: <MoveIcon className="w-8 h-8 text-purple-500 sm:inline-block hidden" />},
+    { id: 2, left: 50, top: 10, icon: <Video className="w-8 h-8 text-purple-500 hidden sm:inline-block" /> },
+    { id: 3, left: 85, top: 70, icon: <Timer className="w-8 h-8 text-purple-500 hidden sm:inline-block" /> },
   ];
   
 
